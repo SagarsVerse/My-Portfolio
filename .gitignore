@@ -1,0 +1,4 @@
+includes/db.php
+includes/config.php
+uploads/
+.env
